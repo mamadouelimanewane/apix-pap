@@ -7,7 +7,7 @@
     "dev": "vite",
     "dev:api": "node dev-server.js",
     "dev:all": "concurrently \"npm run dev\" \"npm run dev:api\"",
-    "build": "tsc && vite build",
+    "build": "tsc && vite build && node .release-check/run.mjs",
     "preview": "vite preview",
     "db:init": "node scripts/init-db.js",
     "db:seed": "node scripts/seed-data.js",
